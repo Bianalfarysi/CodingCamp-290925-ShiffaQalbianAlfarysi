@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 500px;
+  text-align: center;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.input-section input {
+  padding: 8px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+#addBtn {
+  background: #3b82f6;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+.action-section {
+  margin-bottom: 10px;
+}
+
+.action-section button {
+  background: #64748b;
+  border: none;
+  padding: 6px 12px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #475569;
+}
+
+.status-done {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
